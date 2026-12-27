@@ -23,19 +23,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/zerik/demo-bar.svg" width="840" alt="Live preview: claude-desktop-pet" />
-</p>
-
-<p align="center">
   <a href="https://github.com/zerik-dev/claude-desktop-pet">
-    <img src="https://raw.githubusercontent.com/zerik-dev/claude-desktop-pet/main/assets/demo.gif" width="720" alt="Claude Desktop Pet demo" />
+    <img src="https://raw.githubusercontent.com/zerik-dev/claude-desktop-pet/main/assets/demo.gif" width="680" alt="Claude Desktop Pet demo" />
   </a>
 </p>
 
 <p align="center">
   <img src="assets/zerik/overview.svg" height="162" alt="zerik's GitHub Overview" />
   &nbsp;
-  <img src="https://streak-stats.demolab.com?user=zerik-dev&background=171321&border=392B56&stroke=392B56&ring=C4A5FF&fire=C4A5FF&currStreakLabel=C4A5FF&sideLabels=EAE2F8&currStreakNum=F4F1FC&sideNums=F4F1FC&dates=9D8FB9&border_radius=16" height="162" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=zerik-dev&background=1C1726&border=3E1F75&stroke=3E1F75&ring=C4A5FF&fire=C4A5FF&currStreakLabel=C4A5FF&sideLabels=EAE2F8&currStreakNum=EAE2F8&sideNums=EAE2F8&dates=C4B8D9&border_radius=16" height="162" alt="GitHub Streak" />
 </p>
 
 <p align="center">
@@ -44,7 +40,7 @@
 
 <p align="center">
   <a href="https://github.com/zerik-dev?tab=repositories">
-    <img src="assets/zerik/repos-button.svg" width="266" alt="Explore my repositories" />
+    <img src="assets/zerik/repos-button.svg" width="194" alt="My cool repos" />
   </a>
 </p>
 
